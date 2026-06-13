@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góc Bí Mật Của Khánh Chi 🤫</title>
+    <style>
+        /* Cài đặt chung */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hiệu ứng chuyển trang */
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+            animation: fadeInZoom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes fadeInZoom {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Nút bấm */
+        button {
+            background-color: #ff6b81;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 10px 5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(255, 107, 129, 0.3);
+        }
+        button:hover {
+            background-color: #ff4757;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(255, 107, 129, 0.4);
+        }
+        
+        /* Cảnh báo trang 1 */
+        .warning-text {
+            color: #ff4757;
+            font-weight: bold;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        /* Trang 2: Giao diện bài kiểm tra */
+        .exam-paper {
+            border: 2px dashed #a4b0be;
+            padding: 20px;
+            text-align: left;
+            background: #fff;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 15px;
+        }
+
+        /* Lời chúc */
+        .wish-text {
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .highlight { color: #ff4757; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- TRANG 1: Cảnh báo -->
+        <div id="page1" class="page active">
+            <h1>🚨 Cảnh Báo! 🚨</h1>
+            <p class="warning-text">Việc truy cập trang web này có thể gây hại cho điện thoại của bạn.</p>
+            <button onclick="goToPage('page1_5')">Đi tiếp ➡️</button>
+        </div>
+
+        <!-- TRANG 1.5: Troll -->
+        <div id="page1_5" class="page">
+            <h1 style="font-size: 40px; margin-bottom: 0;">🤪</h1>
+            <h2>Ngu thế, cứ bảo gì là làm nấy à =)))</h2>
+            <p style="font-size: 24px; font-weight: bold; color: #ff4757; margin-top: 10px;">Nguuu thttt 🐧</p>
+            <div style="display: flex; justify-content: center; gap: 10px; margin-top: 20px;">
+                <button onclick="goToPage('page2')">Ừ!!!</button>
+                <button onclick="goToPage('page2')">Tôi bị ngu!!!</button>
+            </div>
+        </div>
+
+        <!-- TRANG 2: Chọc ghẹo -->
+        <div id="page2" class="page">
+            <h2>Bài Kiểm Tra 15 Phút 📝</h2>
+            <div class="exam-paper">
+                <p><strong>Câu 1: Hôm nay là ngày gì mà vũ trụ phải chấn động?</strong></p>
+                <p>A. Sinh nhật Tô Ngọc Khánh Chi</p>
+                <p>B. Sau sinh nhật Phong Bùi 3 tháng</p>
+                <p>C. sau valentine trắng 60 ngày</p>
+            </div>
+            <button onclick="goToPage('page3')">Đáp án B chứ còn gì</button>
+        </div>
+
+        <!-- TRANG 3: Triển lãm ảnh độc quyền (Đã thu gọn) -->
+        <div id="page3" class="page">
+            <h2>Cay ko</h2>
+            <button onclick="goToPage('page4')">Ừ có cay</button>
+        </div>
+
+        <!-- TRANG 4: Lời chúc cũ -->
+        <div id="page4" class="page">
+            <h1 style="text-transform: uppercase;">cay thì chúc mừng sinh nhật</h1>
+            <div class="wish-text" style="text-align: left; display: inline-block;">
+                <p><strong>Tuổi mới:</strong></p>
+                <p>✨ Giỏi vừa, khôn hơn, vua trắc nghiệm, cố gắng sau này ko làm cô giáo ngu.</p>
+                <p>✨ Sống tốt, vui vẻ, thờ ơ có chủ ý, ngầu như tao và hạnh phúc.</p>
+                <p>✨ Ko ngã xe, xe ko hỏng, ko đi chân đất, tư duy lên.</p>
+                <p>✨ Chúc mày tất cả, sau ngầu đừng quên tên tao, giàu cho t tí tiền.</p>
+            </div>
+            <p class="highlight" style="font-size: 22px; margin-top: 10px; margin-bottom: 20px;">Cảm động xin 500k 💸</p>
+            <button onclick="goToPage('page5')">Trang cuối nè ➡️</button>
+        </div>
+
+        <!-- TRANG 5: Lời nhắn chân thật, tự nhiên -->
+        <div id="page5" class="page">
+            <div class="wish-text" style="text-align: left; display: inline-block;">
+                <p>sau khoảng thời gian quý báu được làm bạn với t, nay tuổi mới,</p>
+
+                <p>t mong m khôn hơn, mong m khỏe, giỏi hơn, mong m luôn tích cực, mạnh mẽ, lì đòn.</p>
+
+                <p>mong m đạt được những gì mình muốn, luôn là một người bạn mà mọi người yêu quý.</p>
+
+                <p>mong m tất cả.</p>
+
+                <p><strong>~~ may mắn</strong></p>
+            </div>
+            <br>
+            <button onclick="goToPage('page1')">🔄 Bị lừa lại từ đầu</button>
+        </div>
+
+    </div>
+
+    <!-- Script điều khiển chuyển trang -->
+    <script>
+        function goToPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
